@@ -1,7 +1,7 @@
 ```sql
 CREATE DATABASE IF NOT EXISTS `lolhuni` COLLATE 'utf8_general_ci';
 
-create user 'lolhuni'@'%' identified by 'cola12#$';
+create user 'username'@'%' identified by 'password';
 
 grant all privileges on lolhuni.* to 'lolhuni'@'%';
 
